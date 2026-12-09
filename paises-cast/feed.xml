@@ -28,6 +28,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 1: modelos abertos, IA no celular e agentes interoperáveis</title>
+      <description>Tema: tecnologia. Paísio e Paísia conversam sobre a primeira semana de dezembro de 2026 na inteligência artificial: os modelos abertos Ergo, da Amazon, e Qwen4, da Alibaba; a inteligência artificial no dispositivo com a ML Kit Decisions do Google, o Nano Banana 3 e o Transcribe 2 aberto da Cohere; e o grupo Interoperable Context, de OpenAI, Microsoft, NVIDIA e Notion, para agentes compartilharem contexto sem ficar presos a um fornecedor.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-3faf8a91-c21d-4241-9395-4b12e0e88599.mp3" length="10141950" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-3faf8a91-c21d-4241-9395-4b12e0e88599</guid>
+      <pubDate>Wed, 09 Dec 2026 20:06:34 +0000</pubDate>
+      <itunes:duration>632</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-1.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
