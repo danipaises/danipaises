@@ -7,7 +7,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-SOURCE_FEED = "https://muse.ai/podcasts/feed/1464241936778473/d1fc61ae-40b0-4bb0-b2c2-2dc603bd7549"
+SOURCE_FEED = "https://muse.ai/podcasts/feed/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503"
 SELF_FEED = "https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/feed.xml"
 COVER_URL = "https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/logos/paises-cast-principal.jpg"
 CAPAS_BASE = "https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas"
@@ -121,6 +121,8 @@ def main():
                            ("tecnologia", THEMES[1]), ("videogame", THEMES[0])]:
             if key in declared:
                 return theme
+        if "episodio zero" in declared or "episódio zero" in declared:
+            return "principal-0"
         if "resumo" in declared or "segunda" in declared:
             return None
         for key, theme in [("historia", THEMES[2]), ("geografia", THEMES[2]), ("geopolitica", THEMES[2]),
@@ -167,7 +169,10 @@ def main():
     counts = {t: 0 for t in THEMES}
     for item in sorted(items, key=pub_key):
         theme = theme_of(item)
-        if theme is None:
+        if theme == "principal-0":
+            make_cover("principal", 0)
+            cover = f"{CAPAS_BASE}/paises-cast-principal-0.jpg"
+        elif theme is None:
             cover = COVER_URL
         else:
             counts[theme] += 1
