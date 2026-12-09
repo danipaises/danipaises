@@ -21,15 +21,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Mirror feed with owner emails
-        run: python3 paises-cast/update_feed.py
+        run: |
+          pip install --quiet pillow
+          python3 paises-cast/update_feed.py
       - name: Commit updated feed
         run: |
-          if git diff --quiet -- paises-cast/feed.xml; then
+          if git diff --quiet -- paises-cast/feed.xml paises-cast/capas && [ -z "$(git status --porcelain -- paises-cast/capas)" ]; then
             echo "Feed already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add paises-cast/feed.xml
+          git add paises-cast/feed.xml paises-cast/capas
           git commit -m "Update Países Cast feed"
           git push
