@@ -3,7 +3,7 @@
 import urllib.request
 import xml.etree.ElementTree as ET
 
-SOURCE_FEED = "https://muse.ai/podcasts/feed/1464241936778473/acfce814-7969-4711-8920-6324edeab66f"
+SOURCE_FEED = "https://muse.ai/podcasts/feed/1464241936778473/d1fc61ae-40b0-4bb0-b2c2-2dc603bd7549"
 SELF_FEED = "https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/feed.xml"
 COVER_URL = "https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/cover.jpg"
 PRIMARY_EMAIL = "dvpgames77@gmail.com"

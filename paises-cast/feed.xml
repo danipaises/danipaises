@@ -1,30 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <description>Paísio e Paísia, a dupla favorita do Dani Países, conversam revezando videogames e tecnologia, com um episódio mais longo na segunda-feira juntando tudo o que passou e o que aconteceu na última semana. Contatos: dvpgames77@gmail.com, cerpfn@yahoo.com.br, danipaisestoreweb@gmail.com.</description>
-    <item>
-      <title>Países Cast estreia: videogames em dezembro, de Rayman a Path of Exile</title>
-      <description>Primeiro capítulo do Países Cast com Paísio e Paísia, a dupla favorita do Dani Países. Introdução longa explicando o formato: revezamento entre videogames e tecnologia, sem forçar a Nintendo quando não há assunto bom, e conversa sobre os lançamentos de dezembro de 2026 nos videogames em geral.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/acfce814-7969-4711-8920-6324edeab66f/ep-e9ef43a5-68bf-4ea0-8929-48a3f20f07fa.mp3" length="7763070" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-e9ef43a5-68bf-4ea0-8929-48a3f20f07fa</guid>
-      <pubDate>Wed, 09 Dec 2026 01:40:57 +0000</pubDate>
-      <itunes:duration>483</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/cover.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
     <title>Países Cast</title>
-    <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
+    <link>https://github.com/danipaises/danipaises</link>
+    <description>Paísio e Paísia, a dupla favorita do Dani Países, conversam revezando videogames e tecnologia, com um episódio mais longo na segunda-feira juntando tudo o que passou e o que aconteceu na última semana. Contatos: dvpgames77@gmail.com, cerpfn@yahoo.com.br, danipaisestoreweb@gmail.com.</description>
     <language>pt-br</language>
     <copyright>Dani Países</copyright>
     <managingEditor>cerpfn@yahoo.com.br (Dani Países)</managingEditor>
     <webMaster>danipaisestoreweb@gmail.com (Dani Países)</webMaster>
+    <lastBuildDate>Wed, 09 Dec 2026 10:39:58 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/cover.jpg</url>
       <title>Países Cast</title>
-      <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
+      <link>https://github.com/danipaises/danipaises</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Dani Países</itunes:author>
@@ -41,5 +29,16 @@ AI Generated</description>
       <itunes:category text="Video Games" />
     </itunes:category>
     <itunes:category text="Technology" />
+    <item>
+      <title>Países Cast estreia: videogames em dezembro, de Rayman a Path of Exile</title>
+      <description>Primeiro capítulo do Países Cast com Paísio e Paísia. Introdução longa explicando o formato: rotação entre videogames, tecnologia e história, geografia e geopolítica, sem forçar a Nintendo quando não há assunto bom, e conversa sobre os lançamentos de dezembro de 2026 nos videogames em geral.</description>
+      <pubDate>Wed, 09 Dec 2026 10:39:33 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/d1fc61ae-40b0-4bb0-b2c2-2dc603bd7549/ep-4118d5db-7e81-4517-9f3f-eb6dc4833fc3.mp3" length="8278782" type="audio/mpeg" />
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1464241936778473/d1fc61ae-40b0-4bb0-b2c2-2dc603bd7549/ep-4118d5db-7e81-4517-9f3f-eb6dc4833fc3.mp3</guid>
+      <itunes:duration>8:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/cover.jpg" />
+    </item>
   </channel>
 </rss>
