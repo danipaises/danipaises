@@ -3,14 +3,27 @@
   <channel>
     <description>Paísio e Paísia, a dupla favorita do Dani Países, conversam revezando videogames, tecnologia e história, geografia e geopolítica, com um episódio mais longo na segunda-feira juntando tudo o que passou e o que aconteceu na última semana. Contatos: dvpgames77@gmail.com, cerpfn@yahoo.com.br, danipaisestoreweb@gmail.com.</description>
     <item>
-      <title>Países Cast estreia: videogames em dezembro, de Rayman a Path of Exile</title>
-      <description>Primeiro capítulo do Países Cast com Paísio e Paísia. Introdução longa explicando o formato: rotação entre videogames, tecnologia e história, geografia e geopolítica, sem forçar a Nintendo quando não há assunto bom, e conversa sobre os lançamentos de dezembro de 2026 nos videogames em geral.
+      <title>Países Cast episódio zero: como funciona o podcast</title>
+      <description>Tema: episódio zero. Paísio e Paísia explicam como funciona o Países Cast: rotação entre videogames, tecnologia e história, geografia e geopolítica, e o episódio longo de segunda-feira, de 25 a 30 minutos, com história, geografia e geopolítica também.
 
 AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/d1fc61ae-40b0-4bb0-b2c2-2dc603bd7549/ep-4118d5db-7e81-4517-9f3f-eb6dc4833fc3.mp3" length="8278782" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-4118d5db-7e81-4517-9f3f-eb6dc4833fc3</guid>
-      <pubDate>Wed, 09 Dec 2026 10:39:50 +0000</pubDate>
-      <itunes:duration>516</itunes:duration>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-1763662e-8e3f-4f9e-af65-8851437ab9fe.mp3" length="3517182" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-1763662e-8e3f-4f9e-af65-8851437ab9fe</guid>
+      <pubDate>Wed, 09 Dec 2026 11:07:05 +0000</pubDate>
+      <itunes:duration>218</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-principal-0.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Países Cast episódio 1: videogames em dezembro, de Rayman a Path of Exile</title>
+      <description>Tema: videogames. Paísio e Paísia conversam sobre os lançamentos de dezembro de 2026 nos videogames em geral: Rayman Legends Retold, Monster Hunter Wilds no Switch 2, Professor Layton, Path of Exile 2 gratuito e a expansão gratuita de Hollow Knight: Silksong.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-f2b63707-fc8f-4ddb-8a70-972abc4cd04b.mp3" length="9946110" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-f2b63707-fc8f-4ddb-8a70-972abc4cd04b</guid>
+      <pubDate>Wed, 09 Dec 2026 11:07:14 +0000</pubDate>
+      <itunes:duration>620</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-1.jpg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
