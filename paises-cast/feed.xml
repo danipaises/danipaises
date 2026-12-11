@@ -41,6 +41,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 1: 10 de dezembro, mapas redesenhados e direitos declarados</title>
+      <description>Tema: história, geografia e geopolítica. Paísio e Paísia conversam sobre o dia 10 de dezembro na história: o Tratado de Paris de 1898 que redesenhou possessões da Espanha e dos Estados Unidos pelo Pacífico e pelo Caribe, exclaves e corredores atuais como Kaliningrado e o corredor do Cáucaso entre Armênia e Azerbaijão, os estreitos de Ormuz e Bab el-Mandeb, e a Declaração Universal dos Direitos Humanos de 1948, além dos Prêmios Nobel entregues todo ano nesta data.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-f597b07e-3a6e-49a6-9499-67a85ffa47d8.mp3" length="10974462" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-f597b07e-3a6e-49a6-9499-67a85ffa47d8</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:08 +0000</pubDate>
+      <itunes:duration>684</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-1.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
