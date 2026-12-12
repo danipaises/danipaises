@@ -67,6 +67,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 2: GPT-6.3 Astra, agentes de um dia inteiro e código aberto</title>
+      <description>Tema: tecnologia. Paísio e Paísia conversam sobre o GPT-6.3 Astra da OpenAI, lançado em 11 de dezembro de 2026 com áudio e vídeo nativos e modo persistente de até 24 horas, os agentes gerenciados do Claude no Amazon Bedrock, o código aberto da Cloudflare com Clef 2 e Infire e da Unitree com RobotSkills para robôs, a Anthropic reclassificando o risco da pesquisa automatizada de IA como incerto, e o AlphaFold Kinome do Google DeepMind mapeando sinais dentro das células.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-7367f2d7-eef2-4159-b5b3-a9a679854645.mp3" length="10652670" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-7367f2d7-eef2-4159-b5b3-a9a679854645</guid>
+      <pubDate>Sat, 12 Dec 2026 21:00:24 +0000</pubDate>
+      <itunes:duration>664</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-2.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
