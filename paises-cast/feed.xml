@@ -54,6 +54,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 2: The Game Awards 2026, GTA 6 e o dia grátis de Path of Exile 2 e Silksong</title>
+      <description>Tema: videogames. Paísio e Paísia conversam sobre o The Game Awards 2026, com Grand Theft Auto 6 eleito Jogo do Ano, e sobre o dia 11 de dezembro, quando Path of Exile 2 lançou a versão 1.0 gratuita e Hollow Knight: Silksong ganhou a expansão gratuita Sea of Sorrow.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-ee3f555b-24ec-402c-bb77-e609887ba827.mp3" length="9621630" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-ee3f555b-24ec-402c-bb77-e609887ba827</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:16 +0000</pubDate>
+      <itunes:duration>600</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-2.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
