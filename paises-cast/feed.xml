@@ -80,6 +80,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 2: dá para fazer um mapa voltar no tempo?</title>
+      <description>Tema: história, geografia e geopolítica. Paísio e Paísia conversam sobre as conversas de Abu Dhabi, em que a Rússia pede a OTAN de volta às posições de 1997 e o controle de todo o Donbas, a troca de 3.404 prisioneiros prevista para 15 e 16 de dezembro, a Bulgária suspendendo a ajuda à Ucrânia e as fronteiras da Finlândia e da Polônia hoje. E revisitam o 13 de dezembro na história: Drake em 1577, Tasman e a Nova Zelândia em 1642, Malta república em 1974, o alargamento da União Europeia anunciado em 2002, o Tratado de Lisboa de 2007 e os 58 anos do AI-5 no Brasil.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-e1d2c82c-bcd6-45d4-b1b8-f21c83325521.mp3" length="11171070" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-e1d2c82c-bcd6-45d4-b1b8-f21c83325521</guid>
+      <pubDate>Sun, 13 Dec 2026 21:00:20 +0000</pubDate>
+      <itunes:duration>696</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-2.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
