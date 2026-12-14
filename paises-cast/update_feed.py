@@ -200,3 +200,4 @@ if __name__ == "__main__":
 # 2026-12-12: dispara atualizacao do espelho (videogames 2) apos atraso do agendamento.
 # Atualizacao do espelho disparada em 2026-12-12 apos publicar tecnologia 2
 # Atualizacao do espelho em 2026-12-13 historia 2
+# Atualizacao do espelho disparada em 2026-12-14 apos o resumo de segunda-feira.
