@@ -93,6 +93,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast resumo de segunda-feira: a primeira semana, do Game Awards ao Polo Sul</title>
+      <description>Tema: resumo de segunda-feira. Paísio e Paísia recapitulam a primeira semana completa do Países Cast: nos videogames, o The Game Awards 2026 com Grand Theft Auto 6 levando oito prêmios, o dia gratuito de Path of Exile 2 e Silksong e a chegada de Silver Palace; na tecnologia, os modelos abertos, o GPT-6.3 Astra com agente de um dia inteiro, a cúpula do G20 em Miami com a inteligência artificial na pauta e o Instituto Nacional de IA no Recife; e em história, geografia e geopolítica, as conversas sobre a Ucrânia, a troca de prisioneiros prevista para 15 e 16 de dezembro e a parte própria de 14 de dezembro na história, com os 115 anos da chegada de Amundsen ao Polo Sul, Max Planck em 1900 e a declaração de descolonização da ONU de 1960.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-bc585595-2726-4eb2-979a-aa7d7a50810e.mp3" length="13895166" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-bc585595-2726-4eb2-979a-aa7d7a50810e</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:21 +0000</pubDate>
+      <itunes:duration>1734</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/logos/paises-cast-principal.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
