@@ -106,6 +106,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 3: Astro Bot no PS Plus, presentes de Natal e a liquidação da Steam</title>
+      <description>Tema: videogames. Paísio e Paísia conversam sobre a terça-feira movimentada dos videogames: os nove jogos que chegam ao PlayStation Plus Extra e Deluxe no Brasil, com Astro Bot e Mass Effect na frente, as entradas e saídas do Xbox Game Pass, os lançamentos do dia como Commandos: Origins no Switch 2 e o retorno de Sanitarium, e a quinta-feira cheia de 17 de dezembro, com a Promoção de Fim de Ano da Steam, o Winterfest do Fortnite com presentes gratuitos e os jogos misteriosos diários da Epic Games Store. E ainda: a Valve cancelou o Steam Next Fest de fevereiro de 2027.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-570d3df1-c225-4612-88df-da7444aab09d.mp3" length="9721700" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-570d3df1-c225-4612-88df-da7444aab09d</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:25 +0000</pubDate>
+      <itunes:duration>606</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-3.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
