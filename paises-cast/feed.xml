@@ -132,6 +132,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 3: o Brasil não assina, a Índia assina e mil voltam para casa</title>
+      <description>Tema: história, geografia e geopolítica. Paísio e Paísia conversam sobre o dia em que as assinaturas desenharam o mapa: o Brasil foi o único país presente a não assinar a Declaração de Doral do G20 e disse que, sem consenso, ela não é declaração do grupo; a União Europeia e a Índia assinaram em Bruxelas um acordo de livre comércio de cerca de dois bilhões de pessoas, depois de quase vinte anos de negociação; Rússia e Ucrânia trocaram mil e dois prisioneiros de cada lado na fronteira com Belarus, a maior troca da guerra; e o rio Paraguai, empurrado por um El Niño muito forte, ameaça marcas históricas em Assunção. E ainda: dezessete de dezembro na história, de Bolívar aos irmãos Wright.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-eff7a9b7-9e5f-4dbb-9fdb-9bb3dc88c4e0.mp3" length="12907748" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-eff7a9b7-9e5f-4dbb-9fdb-9bb3dc88c4e0</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:18 +0000</pubDate>
+      <itunes:duration>805</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-3.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
