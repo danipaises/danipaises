@@ -119,6 +119,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 3: marco da IA avança, agentes em equipe e modelos de decisão</title>
+      <description>Tema: tecnologia. Paísio e Paísia perguntam quem decide o que a inteligência artificial pode fazer: a Câmara aprovou a urgência do Marco Legal da IA por 298 votos a 154, a Anthropic mediu cerca de 43 mil agentes trabalhando ao mesmo tempo, Google e NVIDIA lançaram modelos de decisão rápidos para agentes, e um estudo da METR mostra que esconder e detectar tarefas escondidas estão melhorando juntos. E ainda: Lyria 4, geração de mídia no navegador com Diffusers.js e a proposta de prova da conjectura de Beal.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-7efc4fb8-0150-46db-94e5-ebdeaf101848.mp3" length="9776612" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-7efc4fb8-0150-46db-94e5-ebdeaf101848</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:06 +0000</pubDate>
+      <itunes:duration>609</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-3.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
