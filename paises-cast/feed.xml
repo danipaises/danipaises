@@ -145,6 +145,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 4: Bond volta, Zelda no cinema e presentes no Fortnite</title>
+      <description>Tema: videogames. Paísio e Paísia conversam sobre o fim de ano nos jogos: a sequência de 007 First Light foi confirmada depois de cinco milhões de cópias, a Nintendo marcou para terça a primeira prévia do filme de Zelda, o Festival Invernal do Fortnite tem quatorze presentes grátis com dois trajes, o PlateUp! está grátis na Epic por vinte e quatro horas, Persona 3 Reload passou de quatro milhões e a demo brasileira de POPAPOM chegou à Steam para jogar com até quatro amigos.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-cdca3812-5b4f-48cd-a564-b41f755c4ce3.mp3" length="9207140" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-cdca3812-5b4f-48cd-a564-b41f755c4ce3</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:23 +0000</pubDate>
+      <itunes:duration>574</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-4.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
