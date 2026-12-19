@@ -158,6 +158,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 4: IA rápida, aberta e ao vivo</title>
+      <description>Tema: tecnologia. Paísio e Paísia conversam sobre onde a inteligência artificial deve morar: o Gemini Helium do Google aposta em velocidade e volume, a Mistral 5 abre os pesos de modelos grandes, o Muse Glimmer 1.5 da Meta tenta rodar no seu computador, o GPT-Live-1.2 da OpenAI escuta, fala e enxerga ao mesmo tempo, e o Brasil aparece com recorde de captação das startups de IA e a votação do Marco Legal marcada para segunda-feira.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-a33d0e5f-bdec-4c31-85b6-39a7b9a17730.mp3" length="10962020" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-a33d0e5f-bdec-4c31-85b6-39a7b9a17730</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:51 +0000</pubDate>
+      <itunes:duration>683</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-4.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
