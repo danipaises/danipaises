@@ -171,6 +171,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 4: portas abertas no mapa, do Iraque à União Europeia</title>
+      <description>Tema: história, geografia e geopolítica. Paísio e Paísia perguntam quem manda numa fronteira: no Iraque, o governo central e a região curda combinaram coordenar juntos a segurança das fronteiras internacionais; na Europa, Ucrânia e Moldávia abriram os dois últimos blocos de negociação para entrar na União Europeia; o Brasil começou a negociar um acordo de livre comércio direto com o Canadá, com porta aberta para o Mercosul entrar depois; e as tréguas de fim de ano entre Rússia e Ucrânia devem valer também no Mar Negro. E ainda: o solstício de amanhã, que traz o dia mais longo do ano para o Brasil, e vinte de dezembro na história, da Compra da Luisiana à devolução de Macau.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-94dbb838-a719-44a4-af87-c538d70a7837.mp3" length="14050532" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-94dbb838-a719-44a4-af87-c538d70a7837</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:23 +0000</pubDate>
+      <itunes:duration>876</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-4.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
