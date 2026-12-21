@@ -184,6 +184,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast resumo de segunda-feira: a semana em que todo mundo decidiu</title>
+      <description>Tema: resumo de segunda-feira. Paísio e Paísia recapitulam as primeiras semanas do Países Cast e a última semana nos três temas: nos videogames, de GTA 6 e Bond aos cinco milhões de Monster Hunter Stories e ao fim anunciado de Destiny: Rising; na tecnologia, a votação do Marco Legal da IA adiada hoje para fevereiro de 2027 e os modelos abertos ganhando terreno; e na história, geografia e geopolítica, acordos assinados e recusados, mil prisioneiros voltando para casa, o solstício que abre o verão no Brasil e os cinquenta e oito anos da Apollo 8.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-b926a581-44f1-4122-9ac9-b885ccf5ffcd.mp3" length="13716260" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-b926a581-44f1-4122-9ac9-b885ccf5ffcd</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:08 +0000</pubDate>
+      <itunes:duration>1711</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/logos/paises-cast-principal.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
