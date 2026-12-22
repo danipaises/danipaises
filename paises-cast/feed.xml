@@ -197,6 +197,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 5: Zelda vira filme e o jogo mora na barra de tarefas</title>
+      <description>Tema: videogames. Paísio e Paísia comentam o dia em que o videogame deixou de ser uma coisa só: a Nintendo mostrou o primeiro trailer do filme live-action de The Legend of Zelda, com Ganondorf, Impa, Beedle e o rei Rhoam confirmados e estreia em 30 de abril de 2027; a PS Plus fechou 2026 com LEGO Party, Marvel Cosmic Invasion e Tales of the Shire; a Epic libera Dungeon Clawler de graça só até amanhã às treze horas; a promoção de fim de ano da Steam segue até 4 de janeiro; e um dragãozinho de Puzzle and Dragons vai morar na barra de tarefas do PC a partir das vinte e duas horas de hoje.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-f60543b2-ed54-42c6-bd26-4d5f608d24d7.mp3" length="9778532" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-f60543b2-ed54-42c6-bd26-4d5f608d24d7</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:09 +0000</pubDate>
+      <itunes:duration>609</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-5.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
