@@ -210,6 +210,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 5: a IA já faz metade da pesquisa, quem vigia?</title>
+      <description>Tema: tecnologia. Paísio e Paísia perguntam quem vigia a IA que já trabalha sozinha: agentes da Anthropic fazendo cerca de metade da pesquisa prática segundo dados internos relatados pela imprensa, a auditoria da METR que achou furos nos monitores, o fiscal híbrido do Google DeepMind, o marco legal da IA no Brasil adiado para fevereiro de 2027, a agenda da ANPD, o supercomputador de Macaíba, o acordo de mais de cem milhões de dólares pela OpenHands, o Pi Roam de código aberto e o Kimi Flash baratinho que fala demais.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-15529549-48b9-4531-9f96-f6381235924c.mp3" length="11761892" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-15529549-48b9-4531-9f96-f6381235924c</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:09 +0000</pubDate>
+      <itunes:duration>733</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-5.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
