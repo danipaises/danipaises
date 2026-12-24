@@ -223,6 +223,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 5: uma trégua de Natal, a ONU muda de mãos e o rio sobe</title>
+      <description>Tema: história, geografia e geopolítica. Na véspera de Natal, Paísio e Paísia olham para um mundo apertando o botão de pausa: a trégua de Natal entre Rússia e Ucrânia, frágil e com acusações dos dois lados; Catherine Pollard, da Guiana, primeira mulher a liderar a ONU, como secretária-geral interina; o Paraguai em catástrofe climática com o rio prestes a bater o recorde de 1983; e três vésperas de Natal que mudaram o mapa, da trégua de 1914 ao Nascer da Terra da Apollo 8.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-71df73cf-22b2-466c-8106-9ef8c6255176.mp3" length="9237092" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-71df73cf-22b2-466c-8106-9ef8c6255176</guid>
+      <pubDate>Thu, 24 Dec 2026 21:00:17 +0000</pubDate>
+      <itunes:duration>576</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-5.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
