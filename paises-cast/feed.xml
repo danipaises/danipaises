@@ -249,6 +249,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 6: óculos proibidos, agentes que adivinham e IA no ar-condicionado</title>
+      <description>Tema: tecnologia. No sábado depois do Natal, Paísio e Paísia olham para os limites da IA no mundo real: o tribunal de Amsterdã que mandou a Meta parar de vender óculos com câmera nos Países Baixos, o teste MultiVerse em que agente que não pergunta quase sempre erra, o app do Antigravity e o fim do Jules, o som criado por texto no ChatGPT e no Codex, o plano de 160 trilhões de ienes do Japão para chips e robôs, a plataforma brasileira que junta editais de pesquisa, o ar-condicionado com IA nas buscas e o filme 3D editável de código aberto da Nvidia.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-1ce238de-fcc3-4f78-a2d3-dbfbf74d3315.mp3" length="11351780" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-1ce238de-fcc3-4f78-a2d3-dbfbf74d3315</guid>
+      <pubDate>Sat, 26 Dec 2026 21:00:25 +0000</pubDate>
+      <itunes:duration>708</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-6.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
