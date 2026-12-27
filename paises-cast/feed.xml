@@ -262,6 +262,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 6: dois minutos e meio na Polônia, um silêncio em Viena e bombeiros no rio</title>
+      <description>Tema: história, geografia e geopolítica. Neste domingo, Paísio e Paísia perguntam quem decide onde fica uma fronteira: o drone russo que caiu na Polônia depois de dois minutos e meio no espaço aéreo do país, a organização europeia de segurança que tenta salvar o próprio futuro com cinco dias de silêncio, a eleição presidencial da Sérvia com só três candidatos e um boicote, os trinta e oito bombeiros brasileiros que cruzaram a Ponte da Amizade para ajudar o Paraguai debaixo d'água e, no fim, o navio que saiu da Inglaterra em vinte e sete de dezembro de mil oitocentos e trinta e um levando um passageiro chamado Charles Darwin.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-048a0b68-c7cd-497b-975c-995c45e0b1e2.mp3" length="14035940" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-048a0b68-c7cd-497b-975c-995c45e0b1e2</guid>
+      <pubDate>Sun, 27 Dec 2026 21:00:09 +0000</pubDate>
+      <itunes:duration>875</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-6.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
