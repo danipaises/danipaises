@@ -275,6 +275,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast resumo de segunda-feira: a semana em que o rio atravessou a fronteira</title>
+      <description>Tema: resumo de segunda-feira. Nesta segunda, vinte e oito de dezembro, Paísio e Paísia recapitularam as semanas do podcast e a última semana nos três temas, com um fio condutor: limites. Teve o filme de Zelda e Deathloop de graça, a inteligência artificial que já trabalha sozinha e precisa de vigia, a trégua de Natal e o rio Paraguai subindo. E as novidades de hoje: o professor apoiado pelos estudantes venceu a eleição na Sérvia, bombeiros brasileiros resgataram famílias ilhadas no Paraguai, Alien: Isolation está grátis na Epic até amanhã, e vinte e oito de dezembro é o dia em que o cinema e o raio X nasceram.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-11038b86-d884-427f-8aee-7fc267914b65.mp3" length="14606180" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-11038b86-d884-427f-8aee-7fc267914b65</guid>
+      <pubDate>Mon, 28 Dec 2026 21:02:02 +0000</pubDate>
+      <itunes:duration>1823</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/logos/paises-cast-principal.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
