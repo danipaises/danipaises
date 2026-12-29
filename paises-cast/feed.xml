@@ -288,6 +288,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 7: um jogo grátis, um que sumiu e noventa mil pessoas juntas</title>
+      <description>Tema: videogames. Nesta terça-feira, vinte e nove de dezembro, Paísio e Paísia perguntam o que é seu num jogo digital. Tem The Survivalists de graça na Epic Games Store até amanhã às treze horas de Brasília, o LEGO Os Incríveis que sumiu das lojas digitais sem aviso no meio de uma promoção, a terceira rodada de reembolsos do Fortnite nos Estados Unidos, os quase noventa e oito jogos novos por dia na Steam em dois mil e vinte e seis e o recorde de quase noventa mil pessoas juntas no VRChat.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-afff0058-81af-4314-ac6f-5f9e45f3a5ba.mp3" length="10260068" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-afff0058-81af-4314-ac6f-5f9e45f3a5ba</guid>
+      <pubDate>Tue, 29 Dec 2026 21:00:13 +0000</pubDate>
+      <itunes:duration>639</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-7.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
