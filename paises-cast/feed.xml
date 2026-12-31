@@ -301,6 +301,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast tecnologia 7: copiar a lição, pagar a IA e ouvir sem internet</title>
+      <description>Tema: tecnologia. Nesta quarta-feira, trinta de dezembro, Paísio e Paísia perguntam em quem confiar na era da IA: a SpaceX teria treinado o Grok escondido com modelos da Anthropic, a Anthropic pediu desculpas por um teste sem aviso no Claude, o Senado brasileiro liberou cota oficial para IA, o Codex Cloud mostra apps de iPhone no navegador, e o código aberto responde com voz offline e projetos brasileiros.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-b6c87e8f-76ab-42f9-bd97-d06666bb4e0a.mp3" length="10233188" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-b6c87e8f-76ab-42f9-bd97-d06666bb4e0a</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:22 +0000</pubDate>
+      <itunes:duration>638</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-tecnologia-7.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
