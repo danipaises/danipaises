@@ -314,6 +314,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast história 7: quarenta e oito anos no Líbano, uma trégua de Ano-Novo e a terra tremendo nos Andes</title>
+      <description>Tema: história, geografia e geopolítica. Nesta quinta-feira, trinta e um de dezembro, Paísio e Paísia fecham o ano perguntando o que um dia só consegue encerrar: o mandato da força de paz da ONU no Líbano termina depois de quarenta e oito anos, o chefe da ONU também se despede, Rússia e Ucrânia concluem a maior troca de prisioneiros no primeiro dia de uma trégua de Ano-Novo, a terra treme fundo na fronteira entre Chile e Argentina, Cuba vive tensão com os Estados Unidos, e o último dia do ano já viu o fim da União Soviética, a entrega do Canal do Panamá e a chegada de Putin ao poder.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-771e3e91-8066-45db-9bc2-8263f9e95a68.mp3" length="10306148" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-771e3e91-8066-45db-9bc2-8263f9e95a68</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:06 +0000</pubDate>
+      <itunes:duration>642</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-historia-geografia-geopolitica-7.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
