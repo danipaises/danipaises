@@ -327,6 +327,19 @@ AI Generated</description>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Países Cast videogames 8: um assalto de graça, Samus no fim do mês e janeiro sem respirar</title>
+      <description>Tema: videogames. Neste primeiro de janeiro de 2027, Paísio e Paísia fazem o mapa de um janeiro lotado de jogos: Payday 3 de graça na Epic até 7 de janeiro, o fim da promoção de inverno da Steam, a temporada 12 de Marvel Rivals com o Doutor Destino, Stranger Than Heaven e Ananta no mesmo dia, o brasileiro Talaka inspirado na mitologia afro-brasileira, Forza Horizon 6 chegando ao PS5 e o dia 28 de janeiro com Metroid Ravenous, Until Dawn 2, Tropico 7 e Witchbrook — e como escolher o que jogar quando tem lançamento demais.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1464241936778473/e21a5f05-c634-4cc0-b731-4fd9db2c2503/ep-9a2386d8-ac26-456c-84fd-8d2dccd09d05.mp3" length="10520420" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-9a2386d8-ac26-456c-84fd-8d2dccd09d05</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:08 +0000</pubDate>
+      <itunes:duration>656</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/danipaises/danipaises/main/paises-cast/capas/paises-cast-videogames-8.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <title>Países Cast</title>
     <link>https://github.com/danipaises/danipaises/tree/main/paises-cast</link>
     <language>pt-br</language>
